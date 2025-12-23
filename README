@@ -1,0 +1,13 @@
+Splunk Add-on for Microsoft Office 365
+
+Splunk base 链接：
+https://splunkbase.splunk.com/app/4055
+
+
+21V修改版本。
+
+使用方式请参考官方链接，配置时设置账户为 Azure 21Vianet 即可
+https://splunk.github.io/splunk-add-on-for-microsoft-office-365/
+
+请注意：本版本修改了API调用的接口版本，请参照官方文档中关于API的描述，使用此APP接入国际版O365的数据时请慎重考虑
+https://learn.microsoft.com/en-us/graph/api/reportroot-getmailboxusagemailboxcounts?view=graph-rest-beta&tabs=http

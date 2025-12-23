@@ -1,0 +1,37 @@
+<form class="form-horizontal form-complex">
+<div class="control-group">
+    <label class="control-label" for="splunk_ta_o365_add_member_to_group_tenant_name">Tenant Name <span class="required">*</span> </label>
+    <div class="controls">
+        <splunk-search-dropdown name="action.splunk_ta_o365_add_member_to_group.param.tenant_name" id="splunk_ta_o365_add_member_to_group_tenant_name"
+                value-field="title"
+                label-field="title"
+                search="| rest /servicesNS/nobody/splunk_ta_o365/splunk_ta_o365_tenants splunk_server=local | dedup title"
+                earliest="-4@h"
+                latest="now"
+ />
+            <span class="help-block">
+        The Tenant name configured in Splunk Add-on for Microsoft Office 365.
+    </span>
+    </div>
+</div>
+<div class="control-group">
+    <label class="control-label" for="splunk_ta_o365_add_member_to_group_group_id">Group ID <span class="required">*</span> </label>
+    <div class="controls">
+<input type="text" name="action.splunk_ta_o365_add_member_to_group.param.group_id"
+        id="splunk_ta_o365_add_member_to_group_group_id" />
+            <span class="help-block">
+        The Id of the group to which the member should be added.
+    </span>
+    </div>
+</div>
+<div class="control-group">
+    <label class="control-label" for="splunk_ta_o365_add_member_to_group_member_id">Member ID <span class="required">*</span> </label>
+    <div class="controls">
+<input type="text" name="action.splunk_ta_o365_add_member_to_group.param.member_id"
+        id="splunk_ta_o365_add_member_to_group_member_id" />
+            <span class="help-block">
+        The Id of the member to be added to the group.
+    </span>
+    </div>
+</div>
+</form>

@@ -1,0 +1,178 @@
+[passwords/credential%3A__REST_CREDENTIAL__%23splunk_ta_o365%23configs%2Fconf-splunk_ta_o365_tenants%3A21V%60%60splunk_cred_sep%60%601%3A]
+owner = admin
+version = 10.0.2
+modtime = 1763542839.384712000
+
+[passwords/credential%3A__REST_CREDENTIAL__%23splunk_ta_o365%23configs%2Fconf-splunk_ta_o365_tenants%3A21V%60%60splunk_cred_sep%60%602%3A]
+owner = admin
+version = 10.0.2
+modtime = 1763542839.493691000
+
+[splunk_ta_o365_tenants/21V]
+owner = admin
+version = 10.0.2
+modtime = 1763542839.597788000
+
+[indexes/21v]
+owner = admin
+version = 10.0.2
+modtime = 1763542865.834419000
+
+[inputs/splunk_ta_o365_management_activity%3A%2F%2Fmanagement_activity_audit_aad]
+owner = admin
+version = 10.0.2
+modtime = 1763686702.382451000
+
+[inputs/splunk_ta_o365_graph_api%3A%2F%2F0365_GROUP_ACTIVITY_DETAIL]
+owner = admin
+version = 10.0.2
+modtime = 1763650527.805978000
+
+[inputs/splunk_ta_o365_graph_api%3A%2F%2Faudit_logs_sign_ins]
+owner = admin
+version = 10.0.2
+modtime = 1763545829.592750000
+
+[inputs/splunk_ta_o365_graph_api%3A%2F%2Fservice_health]
+owner = admin
+version = 10.0.2
+modtime = 1763557100.095279000
+
+[inputs/splunk_ta_o365_graph_api%3A%2F%2Fservice_update_messages]
+owner = admin
+version = 10.0.2
+modtime = 1763557244.306965000
+
+[inputs/splunk_ta_o365_graph_api%3A%2F%2Fmailbox_usage_detail]
+owner = admin
+version = 10.0.2
+modtime = 1763650194.688540000
+
+[collections/splunk_ta_o365_MailboxUsageDetail_mailbox_usage_detail]
+owner = splunk-system-user
+version = 10.0.2
+modtime = 1763557312.629872000
+
+[inputs/splunk_ta_o365_graph_api%3A%2F%2Fmailbox_usage_counts]
+owner = admin
+version = 10.0.2
+modtime = 1763650405.923062000
+
+[collections/splunk_ta_o365_MailboxUsageMailboxCounts_mailbox_usage_counts]
+owner = splunk-system-user
+version = 10.0.2
+modtime = 1763557486.914950000
+
+[inputs/splunk_ta_o365_graph_api%3A%2F%2F0364_services_user_counts]
+owner = admin
+version = 10.0.2
+modtime = 1763650577.230193000
+
+[collections/splunk_ta_o365_Office365ServicesUserCounts_0364_services_user_counts]
+owner = splunk-system-user
+version = 10.0.2
+modtime = 1763557834.923532000
+
+[inputs/splunk_ta_o365_microsoft_entra_id_metadata%3A%2F%2Fmetadata]
+owner = admin
+version = 10.0.2
+modtime = 1763695329.166546000
+
+[inputs/splunk_ta_o365_management_activity%3A%2F%2Faudit_general]
+owner = admin
+version = 10.0.2
+modtime = 1763688009.749973000
+
+[passwords/credential%3A__REST_CREDENTIAL__%23splunk_ta_o365%23configs%2Fconf-splunk_ta_o365_tenants%3A21V2%60%60splunk_cred_sep%60%601%3A]
+owner = admin
+version = 10.0.2
+modtime = 1763646350.338292000
+
+[passwords/credential%3A__REST_CREDENTIAL__%23splunk_ta_o365%23configs%2Fconf-splunk_ta_o365_tenants%3A21V2%60%60splunk_cred_sep%60%602%3A]
+owner = admin
+version = 10.0.2
+modtime = 1763646350.443934000
+
+[splunk_ta_o365_tenants/21V2]
+owner = admin
+version = 10.0.2
+modtime = 1763646350.557384000
+
+[inputs/splunk_ta_o365_graph_api%3A%2F%2Fone_drive_activity_user_counts]
+owner = admin
+version = 10.0.2
+modtime = 1763650696.118314000
+
+[collections/splunk_ta_o365_OneDriveActivityUserCounts_one_drive_activity_user_counts]
+owner = splunk-system-user
+version = 10.0.2
+modtime = 1763650702.888521000
+
+[inputs/splunk_ta_o365_graph_api%3A%2F%2Fone_drive_usage_account_detail]
+owner = admin
+version = 10.0.2
+modtime = 1763650778.952616000
+
+[inputs/splunk_ta_o365_graph_api%3A%2F%2Fone_drive_usage_storage]
+owner = admin
+version = 10.0.2
+modtime = 1763650918.820404000
+
+[collections/splunk_ta_o365_OneDriveUsageStorage_one_drive_usage_storage]
+owner = splunk-system-user
+version = 10.0.2
+modtime = 1763650925.760601000
+
+[inputs/splunk_ta_o365_graph_api%3A%2F%2Fshare_point_site_usage_detail]
+owner = admin
+version = 10.0.2
+modtime = 1763651047.214941000
+
+[inputs/splunk_ta_o365_graph_api%3A%2F%2Fteams_user_activity_counts]
+owner = admin
+version = 10.0.2
+modtime = 1763651161.462256000
+
+[collections/splunk_ta_o365_TeamsUserActivityCounts_teams_user_activity_counts]
+owner = splunk-system-user
+version = 10.0.2
+modtime = 1763651163.444717000
+
+[inputs/splunk_ta_o365_graph_api%3A%2F%2Fyammer_groups_activity_detail]
+owner = admin
+version = 10.0.2
+modtime = 1763651291.882956000
+
+[inputs/splunk_ta_o365_management_activity%3A%2F%2Faudit_exchange]
+owner = admin
+version = 10.0.2
+modtime = 1763688159.753700000
+
+[inputs/splunk_ta_o365_management_activity%3A%2F%2Faudit_sharepoint]
+owner = admin
+version = 10.0.2
+modtime = 1763689931.682318000
+
+[inputs/splunk_ta_o365_management_activity%3A%2F%2Fdlp_all]
+owner = admin
+version = 10.0.2
+modtime = 1763690175.768022000
+
+[splunk_ta_o365_settings/logging]
+version = 10.0.2
+modtime = 1763691810.482684000
+
+[indexes/21v_email]
+owner = admin
+version = 10.0.2
+modtime = 1763818113.601670000
+
+[inputs/splunk_ta_o365_message_trace%3A%2F%2Fmessage_trace]
+owner = admin
+version = 10.0.2
+modtime = 1763951966.146375000
+
+[inputs/splunk_ta_o365_message_trace%3A%2F%2Fmessage_trace_v2]
+owner = admin
+version = 10.0.2
+modtime = 1763863383.950211000

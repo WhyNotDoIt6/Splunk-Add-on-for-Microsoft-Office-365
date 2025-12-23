@@ -1,0 +1,3 @@
+splunk_ta_o365/local/*
+*.pyc
+__pycache__/
